@@ -1,0 +1,5 @@
+{
+  "name": "Salary Calculator",
+  "description": "An AI-powered salary calculator, providing estimates based on job title, years of experience, and city.",
+  "requestFramePermissions": []
+}
